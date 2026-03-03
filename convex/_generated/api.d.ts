@@ -8,7 +8,11 @@
  * @module
  */
 
+import type * as applications from "../applications.js";
 import type * as http from "../http.js";
+import type * as jobs from "../jobs.js";
+import type * as lib_checkJobLimit from "../lib/checkJobLimit.js";
+import type * as lib_plans from "../lib/plans.js";
 import type * as organizations from "../organizations.js";
 import type * as users from "../users.js";
 
@@ -19,7 +23,11 @@ import type {
 } from "convex/server";
 
 declare const fullApi: ApiFromModules<{
+  applications: typeof applications;
   http: typeof http;
+  jobs: typeof jobs;
+  "lib/checkJobLimit": typeof lib_checkJobLimit;
+  "lib/plans": typeof lib_plans;
   organizations: typeof organizations;
   users: typeof users;
 }>;
