@@ -16,9 +16,6 @@ export default function Home() {
           <Link href="/jobs" className="text-sm hover:underline">
             Browse Jobs
           </Link>
-          <Link href="/pricing" className="text-sm hover:underline">
-            Pricing
-          </Link>
           <SignedOut>
             <SignInButton mode="modal">
               <button className="text-sm px-4 py-2 rounded-md border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800">
